@@ -1,8 +1,6 @@
-code = input("2진수 입력>> ")
-
-a = int(code[0])
-b = int(code[1])
-c = int(code[2])
-
-result = a * 4 + b * 2 + c * 1
-print("변환된 10진수 :", result)
+num = input('세자리 이진수 입력')
+num = int (num)
+part100 = num // 100 * 4
+part10 = num // 10 % 10 * 2
+part1 = num % 10 * 1
+print(part100+ part10+ part1)
